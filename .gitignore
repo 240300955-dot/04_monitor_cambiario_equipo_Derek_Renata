@@ -3,3 +3,5 @@
 .auth/
 __pycache__/
 salidas/
+intercambio/
+salida/

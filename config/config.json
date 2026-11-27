@@ -1,0 +1,30 @@
+{
+  "serie": "SF43718",
+  "api_base": "https://www.banxico.org.mx/SieAPIRest/service/v1/series",
+  "observaciones": 10,
+  "dias_atras": 25,
+  "fecha_corte": "hoy",
+  "zona_horaria": "America/Cancun",
+  "timeout_seg": 15,
+  "reintentos": 3,
+  "max_antiguedad_dias": 5,
+  "redondeo": "Cada partida a 2 decimales (mitad hacia arriba) y luego se suma",
+  "rutas": {
+    "cartera": "recursos/04_monitor_cambiario/cartera.csv",
+    "simulada": "recursos/04_monitor_cambiario/pruebas/respuesta_simulada.json",
+    "excel": "salida/Monitor_Cambiario.xlsx"
+  },
+  "escenarios_fechas": [],
+  "escenarios_prueba": [20.00, 21.00],
+  "web": {
+    "url": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=6&idCuadro=CF102&accion=consultarCuadro&locale=es",
+    "col_fecha": 0,
+    "col_fix": "auto",
+    "timeout_ms": 20000,
+    "headless": false,
+    "fechas_a_verificar": 3
+  },
+  "correo": {
+    "destino": "240300955@ucaribe.edu.mx"
+  }
+}

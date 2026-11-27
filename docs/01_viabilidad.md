@@ -44,7 +44,7 @@ Token con código de seguridad manual; días sin publicación; Excel abierto blo
 cartera -> API Banxico -> validación -> cálculo/escenarios -> Excel -> Playwright verifica -> PAD envía correo -> PAD comprueba recepción
 
 ## Evidencias del hito
-* [ ] Consulta real funcionando
-* [ ] 3 observaciones verificadas a mano
+* [x] Consulta real funcionando
+* [x] 3 observaciones verificadas a mano
 * [x] Correo de prueba recibido
 * [x] Excel abre desde PAD
