@@ -1,0 +1,11 @@
+﻿id,concepto,cantidad,unitario_usd,presupuesto_mxn
+C01,Mini PC,2,300,12000
+C02,Monitor,3,120,7000
+C03,Teclado,5,15,1500
+C04,Mouse,5,10,1000
+C05,Audifonos,3,25,1500
+C06,SSD,4,45,3500
+C07,Memoria RAM,4,35,2800
+C08,Camara web,2,40,1700
+C09,Adaptador USB,5,12,1200
+C10,Switch,1,80,1500

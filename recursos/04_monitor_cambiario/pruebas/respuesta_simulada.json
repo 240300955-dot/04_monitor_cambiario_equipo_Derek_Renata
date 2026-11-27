@@ -1,0 +1,57 @@
+{
+  "naturaleza": "SIMULADO_NO_BANXICO",
+  "bmx": {
+    "series": [
+      {
+        "idSerie": "SIM-FIX",
+        "titulo": "Escenario didactico, no dato oficial",
+        "datos": [
+          {
+            "fecha": "2026-11-02",
+            "dato": "19.5"
+          },
+          {
+            "fecha": "2026-11-03",
+            "dato": "19.8"
+          },
+          {
+            "fecha": "2026-11-04",
+            "dato": "20"
+          },
+          {
+            "fecha": "2026-11-05",
+            "dato": "20.2"
+          },
+          {
+            "fecha": "2026-11-06",
+            "dato": "20.5"
+          },
+          {
+            "fecha": "2026-11-09",
+            "dato": "21"
+          },
+          {
+            "fecha": "2026-11-10",
+            "dato": "20.8"
+          },
+          {
+            "fecha": "2026-11-11",
+            "dato": "20.4"
+          },
+          {
+            "fecha": "2026-11-12",
+            "dato": "20.1"
+          },
+          {
+            "fecha": "2026-11-13",
+            "dato": "20"
+          },
+          {
+            "fecha": "2026-11-14",
+            "dato": "N/E"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "serie": "SF43718",
+  "unidad": "MXN por USD",
+  "token_variable_entorno": "BANXICO_TOKEN",
+  "token": null,
+  "fecha_corte": "CONFIGURAR_FECHA_DE_EJECUCION",
+  "redondeo": "partida a dos decimales, mitad hacia arriba; sumar partidas redondeadas",
+  "destinatario": "CONFIGURAR_BUZON_DE_PRUEBA"
+}

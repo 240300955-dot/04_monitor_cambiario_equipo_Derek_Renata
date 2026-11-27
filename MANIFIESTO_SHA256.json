@@ -1,0 +1,20 @@
+{
+  ".gitignore": "7f7979ff9b63d67417d206db42a0cbc0684f350dd2d2b1e7b63ab2e43839cdb9",
+  "00_condiciones_comunes.md": "17fe546e4d3a4906c653c5c7be2582ba0b11377199abedbefbf4182ae2149224",
+  "EMPEZAR.md": "5afbeb7ebdcea8f9c5ad4396aaee5b583e97084cca9a779a756d8d16f50f6995",
+  "PRACTICA.html": "90b6e7262fad3622926896570ad05c4fa7c6007ea2de0b2d41ca5dc62c8fca23",
+  "PRACTICA.md": "3ecca82537aa6cc425dfcf1886ffa7e9c97263f18950b4c09576f54701dcefff",
+  "herramientas/ENTORNO_WINDOWS.md": "fcb95e4915fc055e28f09a0eace6165172d539f564308d40f643638646759754",
+  "herramientas/INICIAR_SERVIDOR.cmd": "f13f255c01e5703e9138d9d7fc7261ad158c71b66a265d093d73b5fcc718fa0e",
+  "herramientas/requirements_sugeridos.txt": "09bceaf7d1a2df0737180f596a3e9869d3ad0033853ba8edc3bc3f0d5e9a5fb7",
+  "herramientas/servidor_pruebas.py": "63e0cfcaf72eba9bb0525bca2e0cf7d9bae0b3ccca982c4cb345063dc8c4c4bc",
+  "herramientas/verificar_entorno.py": "b8278aad77c0c50f410e12340dc30c8485b6ce05802ab0f7aadc6917418180b7",
+  "recursos/04_monitor_cambiario/EMPEZAR.md": "b3bc78f3857c8e374338bdb49c3748645ac96c61d2b1bdbff408f6295e515bd3",
+  "recursos/04_monitor_cambiario/cartera.csv": "9084e6f2c05630d69224db80dae42c4015286f4f03d6b3cdcc5255dcf7a694b7",
+  "recursos/04_monitor_cambiario/config_ejemplo.json": "1807da6a226203c5b987a353bef297462e80dfee7651e666dadf1663759fa489",
+  "recursos/04_monitor_cambiario/pruebas/cartera_invalida.csv": "f1349adfec9703159669af1739b132ee03b261c4e941c27664aeab2e207b0b78",
+  "recursos/04_monitor_cambiario/pruebas/respuesta_simulada.json": "439bf02e6bf8a04b6c923867b13bc22f300dda6161b3b37923f92b20164716d7",
+  "recursos/04_monitor_cambiario/pruebas/serie_simulada.csv": "6182ab97671418358e798a635e472bc3a39881efa1eb3604489112a91a60d231",
+  "recursos/04_monitor_cambiario/respaldo/banxico_CF102.html": "58cf3d0e22f673e5866fe1ba581d749a0c805956f842a4e66f8a9a54ea5df890",
+  "recursos/04_monitor_cambiario/respaldo/banxico_CF102.html.meta.json": "9dbcad6530690bfab7601772ad496535a8f316d43e911bd616c082bb9e3400f4"
+}
