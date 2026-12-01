@@ -1,0 +1,25 @@
+{
+  "n_total": 10,
+  "n_evaluadas": 10,
+  "excedidas": [
+    "C02",
+    "C06",
+    "C10"
+  ],
+  "no_evaluables": [],
+  "total_estimado_mxn": 33421.66,
+  "suma_presupuestada_mxn": 33700.0,
+  "diferencia_mxn": -278.34,
+  "parcial": false,
+  "tipo_total": "COMPLETO (10 de 10 partidas)",
+  "run_id": "20261129-161452",
+  "fecha_referencia": "2026-11-27",
+  "tipo_cambio": "19.6598",
+  "antiguedad_dias": 2,
+  "fecha_consulta": "2026-11-29T16:14:52-05:00",
+  "fuente": "API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)",
+  "modo": "real",
+  "obs_nuevas": 0,
+  "obs_existentes": 17,
+  "revisiones": 0
+}

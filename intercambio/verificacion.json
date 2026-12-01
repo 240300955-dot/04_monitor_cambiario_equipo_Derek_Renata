@@ -1,0 +1,27 @@
+{
+  "run_id": "20261129-161452",
+  "coinciden": 3,
+  "total": 3,
+  "detalle": [
+    {
+      "fecha": "2026-11-25",
+      "api": 19.704,
+      "web": 19.704,
+      "coincide": true
+    },
+    {
+      "fecha": "2026-11-26",
+      "api": 19.7203,
+      "web": 19.7203,
+      "coincide": true
+    },
+    {
+      "fecha": "2026-11-27",
+      "api": 19.6598,
+      "web": 19.6598,
+      "coincide": true
+    }
+  ],
+  "captura": "evidencias/cf102_20261129-161452.png",
+  "resumen": "3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))"
+}

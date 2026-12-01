@@ -1,0 +1,14 @@
+Evaluación de cartera ficticia (solo importes de artículos: sin envío, comisiones ni impuestos).
+Ejecución: 20261129-161452
+Fecha/hora de consulta: 2026-11-29T16:14:52-05:00 (America/Cancun)
+Fecha de referencia (fecha del dato FIX): 2026-11-27 (antigüedad: 2 días)
+Fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+Tipo de cambio usado: 19.6598 MXN/USD
+Tipo de total: COMPLETO (10 de 10 partidas)
+Total estimado: 33,421.66 MXN
+Suma presupuestada: 33,700.00 MXN
+Diferencia: -278.34 MXN
+Partidas excedidas (3): C02, C06, C10
+No evaluables (revisión): ninguna
+Verificación web (Playwright): 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+Excel adjunto: salida/Monitor_Cambiario.xlsx (hojas Evaluación, Serie, Escenarios, Incidencias, Ejecuciones).

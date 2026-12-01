@@ -1,0 +1,133 @@
+2026-11-26T23:11:29-05:00 | 20261126-231129 | consulta | OK | fuente: SIMULADO (archivo local de pruebas)
+2026-11-26T23:11:29-05:00 | 20261126-231129 | validacion | OK | ref 2026-11-13 = 20.0
+2026-11-26T23:11:29-05:00 | 20261126-231129 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-26T23:11:29-05:00 | 20261126-231129 | excel | OK | Serie: 11 nuevas, 0 repetidas, 0 revisadas
+2026-11-26T23:12:49-05:00 | 20261126-231248 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-26T23:12:49-05:00 | 20261126-231248 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-26T23:12:49-05:00 | 20261126-231248 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-26T23:12:49-05:00 | 20261126-231248 | excel | OK | Serie: 17 nuevas, 0 repetidas, 0 revisadas
+2026-11-26T23:13:05-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (columna FIX #29)
+2026-11-26T23:13:22-05:00 | 20261126-231248 | reporte | PARCIAL | adjuntar=SI
+2026-11-26T23:19:30-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (columna FIX #None)
+2026-11-26T23:23:02-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (columna FIX #None)
+2026-11-26T23:23:16-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (columna FIX #None)
+2026-11-26T23:26:08-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila FIX)
+2026-11-26T23:29:07-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:29:46-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:30:48-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:32:05-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:32:20-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:33:07-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:34:08-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:35:31-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:38:52-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:39:16-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:40:06-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila FIX (Gráfica CF102))
+2026-11-26T23:41:56-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:42:55-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:43:33-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila None)
+2026-11-26T23:44:54-05:00 | 20261126-231248 | verificacion_web | PARCIAL | 0 de 3 coinciden (fila 0)
+2026-11-26T23:49:10-05:00 | 20261126-234909 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-26T23:49:10-05:00 | 20261126-234909 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-26T23:49:10-05:00 | 20261126-234909 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-26T23:49:10-05:00 | 20261126-234909 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-27T00:00:21-05:00 | 20261127-000021 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T00:00:21-05:00 | 20261127-000021 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-27T00:00:21-05:00 | 20261127-000021 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T00:00:21-05:00 | 20261127-000021 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-27T00:00:23-05:00 | 20261127-000023 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T00:00:23-05:00 | 20261127-000023 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-27T00:00:23-05:00 | 20261127-000023 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T00:00:24-05:00 | 20261127-000023 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-27T00:11:05-05:00 | 20261127-001105 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T00:11:05-05:00 | 20261127-001105 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-27T00:11:05-05:00 | 20261127-001105 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T00:11:05-05:00 | 20261127-001105 | excel | ERROR | Excel bloqueado
+2026-11-27T00:12:26-05:00 | 20261127-001225 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T00:12:26-05:00 | 20261127-001225 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-27T00:12:26-05:00 | 20261127-001225 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T00:12:26-05:00 | 20261127-001225 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-27T00:12:35-05:00 | 20261127-001225 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T00:14:20-05:00 | 20261127-001420 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T00:14:20-05:00 | 20261127-001420 | validacion | OK | ref 2026-11-26 = 19.7203
+2026-11-27T00:14:20-05:00 | 20261127-001420 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T00:14:20-05:00 | 20261127-001420 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-27T00:14:29-05:00 | 20261127-001420 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:24:16-05:00 | 20261127-152416 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:24:16-05:00 | 20261127-152416 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:24:16-05:00 | 20261127-152416 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:24:17-05:00 | 20261127-152416 | excel | OK | Serie: 1 nuevas, 17 repetidas, 0 revisadas
+2026-11-27T15:24:30-05:00 | 20261127-152416 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:24:30-05:00 | 20261127-152416 | reporte | OK | adjuntar=SI
+2026-11-27T15:29:32-05:00 | 20261127-152931 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:29:32-05:00 | 20261127-152931 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:29:32-05:00 | 20261127-152931 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:29:32-05:00 | 20261127-152931 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T15:29:41-05:00 | 20261127-152931 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:29:42-05:00 | 20261127-152931 | reporte | OK | adjuntar=SI
+2026-11-27T15:34:41-05:00 | 20261127-153441 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:34:41-05:00 | 20261127-153441 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:34:41-05:00 | 20261127-153441 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:34:41-05:00 | 20261127-153441 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T15:34:50-05:00 | 20261127-153441 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:34:51-05:00 | 20261127-153441 | reporte | OK | adjuntar=SI
+2026-11-27T15:37:57-05:00 | 20261127-153757 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:37:57-05:00 | 20261127-153757 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:37:57-05:00 | 20261127-153757 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:37:57-05:00 | 20261127-153757 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T15:38:06-05:00 | 20261127-153757 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:38:07-05:00 | 20261127-153757 | reporte | OK | adjuntar=SI
+2026-11-27T15:39:44-05:00 | 20261127-153944 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:39:44-05:00 | 20261127-153944 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:39:44-05:00 | 20261127-153944 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:39:45-05:00 | 20261127-153944 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T15:39:54-05:00 | 20261127-153944 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:39:54-05:00 | 20261127-153944 | reporte | OK | adjuntar=SI
+2026-11-27T15:49:26-05:00 | 20261127-154925 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:49:26-05:00 | 20261127-154925 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:49:26-05:00 | 20261127-154925 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:49:26-05:00 | 20261127-154925 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T15:49:35-05:00 | 20261127-154925 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:49:36-05:00 | 20261127-154925 | reporte | OK | adjuntar=SI
+2026-11-27T15:56:50-05:00 | 20261127-155649 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T15:56:50-05:00 | 20261127-155649 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T15:56:50-05:00 | 20261127-155649 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T15:56:50-05:00 | 20261127-155649 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T15:56:58-05:00 | 20261127-155649 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T15:56:59-05:00 | 20261127-155649 | reporte | OK | adjuntar=SI
+2026-11-27T16:09:24-05:00 | 20261127-160924 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T16:09:24-05:00 | 20261127-160924 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T16:09:24-05:00 | 20261127-160924 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T16:09:24-05:00 | 20261127-160924 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T16:09:33-05:00 | 20261127-160924 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T16:09:34-05:00 | 20261127-160924 | reporte | OK | adjuntar=SI
+2026-11-27T17:42:53-05:00 | 20261127-174252 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-27T17:42:53-05:00 | 20261127-174252 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-27T17:42:53-05:00 | 20261127-174252 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-27T17:42:53-05:00 | 20261127-174252 | excel | OK | Serie: 0 nuevas, 18 repetidas, 0 revisadas
+2026-11-27T17:43:03-05:00 | 20261127-174252 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-27T17:43:03-05:00 | 20261127-174252 | reporte | OK | adjuntar=SI
+2026-11-29T15:48:18-05:00 | 20261129-154817 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-29T15:48:18-05:00 | 20261129-154817 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-29T15:48:18-05:00 | 20261129-154817 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-29T15:48:18-05:00 | 20261129-154817 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-29T15:48:33-05:00 | 20261129-154817 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-29T15:48:34-05:00 | 20261129-154817 | reporte | OK | adjuntar=SI
+2026-11-29T15:52:10-05:00 | 20261129-155209 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-29T15:52:10-05:00 | 20261129-155209 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-29T15:52:10-05:00 | 20261129-155209 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-29T15:52:10-05:00 | 20261129-155209 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-29T15:52:20-05:00 | 20261129-155209 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-29T15:52:20-05:00 | 20261129-155209 | reporte | OK | adjuntar=SI
+2026-11-29T16:10:55-05:00 | 20261129-161055 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-29T16:10:55-05:00 | 20261129-161055 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-29T16:10:55-05:00 | 20261129-161055 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-29T16:10:56-05:00 | 20261129-161055 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-29T16:11:08-05:00 | 20261129-161055 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-29T16:11:09-05:00 | 20261129-161055 | reporte | OK | adjuntar=SI
+2026-11-29T16:14:52-05:00 | 20261129-161452 | consulta | OK | fuente: API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)
+2026-11-29T16:14:52-05:00 | 20261129-161452 | validacion | OK | ref 2026-11-27 = 19.6598
+2026-11-29T16:14:52-05:00 | 20261129-161452 | evaluacion | OK | COMPLETO (10 de 10 partidas); excedidas=3
+2026-11-29T16:14:53-05:00 | 20261129-161452 | excel | OK | Serie: 0 nuevas, 17 repetidas, 0 revisadas
+2026-11-29T16:15:03-05:00 | 20261129-161452 | verificacion_web | OK | 3 de 3 coinciden (columna FIX #FIX (CF102 / SF43718))
+2026-11-29T16:15:03-05:00 | 20261129-161452 | reporte | OK | adjuntar=SI

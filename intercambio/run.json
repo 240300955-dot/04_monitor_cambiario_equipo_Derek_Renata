@@ -1,0 +1,10 @@
+{
+  "run_id": "20261129-161452",
+  "inicio": "2026-11-29T16:14:52-05:00",
+  "zona": "America/Cancun",
+  "modo": "real",
+  "fuente": "API Banxico SIE (https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718)",
+  "incidencias": [],
+  "titulo_serie": "Tipo de cambio                                          Pesos por dólar E.U.A. Tipo de cambio para solventar obligaciones denominadas en moneda extranjera Fecha de determinación (FIX)",
+  "evidencia_fuente": "respaldo\\SF43718_2026-11-04_2026-11-29_run20261129-161452.json"
+}

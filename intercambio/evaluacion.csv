@@ -1,0 +1,11 @@
+id,concepto,cantidad,unitario_usd,presupuesto_mxn,subtotal_usd,estimado_mxn,diferencia_mxn,pct_sobre_presupuesto,estado,motivo
+C01,Mini PC,2,300,12000,600.0,11795.88,-204.12,-1.7,DENTRO,
+C02,Monitor,3,120,7000,360.0,7077.53,77.53,1.11,EXCEDE,
+C03,Teclado,5,15,1500,75.0,1474.49,-25.51,-1.7,DENTRO,
+C04,Mouse,5,10,1000,50.0,982.99,-17.01,-1.7,DENTRO,
+C05,Audifonos,3,25,1500,75.0,1474.49,-25.51,-1.7,DENTRO,
+C06,SSD,4,45,3500,180.0,3538.76,38.76,1.11,EXCEDE,
+C07,Memoria RAM,4,35,2800,140.0,2752.37,-47.63,-1.7,DENTRO,
+C08,Camara web,2,40,1700,80.0,1572.78,-127.22,-7.48,DENTRO,
+C09,Adaptador USB,5,12,1200,60.0,1179.59,-20.41,-1.7,DENTRO,
+C10,Switch,1,80,1500,80.0,1572.78,72.78,4.85,EXCEDE,

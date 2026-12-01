@@ -1,0 +1,56 @@
+escenario,tipo,fecha_dato,tipo_cambio,id,estimado_mxn,presupuesto_mxn,diferencia_mxn,estado
+Histórico 1,historico_real,2026-11-04,18.6285,C01,11177.1,12000,-822.9,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C02,6706.26,7000,-293.74,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C03,1397.14,1500,-102.86,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C04,931.43,1000,-68.57,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C05,1397.14,1500,-102.86,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C06,3353.13,3500,-146.87,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C07,2607.99,2800,-192.01,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C08,1490.28,1700,-209.72,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C09,1117.71,1200,-82.29,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,C10,1490.28,1500,-9.72,DENTRO
+Histórico 1,historico_real,2026-11-04,18.6285,TOTAL,31668.46,33700.0,-2031.54,0 excedidas; COMPLETO (10 de 10 partidas)
+Histórico 2,historico_real,2026-11-17,18.4677,C01,11080.62,12000,-919.38,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C02,6648.37,7000,-351.63,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C03,1385.08,1500,-114.92,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C04,923.39,1000,-76.61,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C05,1385.08,1500,-114.92,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C06,3324.19,3500,-175.81,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C07,2585.48,2800,-214.52,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C08,1477.42,1700,-222.58,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C09,1108.06,1200,-91.94,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,C10,1477.42,1500,-22.58,DENTRO
+Histórico 2,historico_real,2026-11-17,18.4677,TOTAL,31395.11,33700.0,-2304.89,0 excedidas; COMPLETO (10 de 10 partidas)
+Histórico 3,historico_real,2026-11-26,19.7203,C01,11832.18,12000,-167.82,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C02,7099.31,7000,99.31,EXCEDE
+Histórico 3,historico_real,2026-11-26,19.7203,C03,1479.02,1500,-20.98,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C04,986.02,1000,-13.98,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C05,1479.02,1500,-20.98,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C06,3549.65,3500,49.65,EXCEDE
+Histórico 3,historico_real,2026-11-26,19.7203,C07,2760.84,2800,-39.16,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C08,1577.62,1700,-122.38,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C09,1183.22,1200,-16.78,DENTRO
+Histórico 3,historico_real,2026-11-26,19.7203,C10,1577.62,1500,77.62,EXCEDE
+Histórico 3,historico_real,2026-11-26,19.7203,TOTAL,33524.5,33700.0,-175.5,3 excedidas; COMPLETO (10 de 10 partidas)
+Prueba 20.00,ejemplo_ficticio,,20.0,C01,12000.0,12000,0.0,IGUAL
+Prueba 20.00,ejemplo_ficticio,,20.0,C02,7200.0,7000,200.0,EXCEDE
+Prueba 20.00,ejemplo_ficticio,,20.0,C03,1500.0,1500,0.0,IGUAL
+Prueba 20.00,ejemplo_ficticio,,20.0,C04,1000.0,1000,0.0,IGUAL
+Prueba 20.00,ejemplo_ficticio,,20.0,C05,1500.0,1500,0.0,IGUAL
+Prueba 20.00,ejemplo_ficticio,,20.0,C06,3600.0,3500,100.0,EXCEDE
+Prueba 20.00,ejemplo_ficticio,,20.0,C07,2800.0,2800,0.0,IGUAL
+Prueba 20.00,ejemplo_ficticio,,20.0,C08,1600.0,1700,-100.0,DENTRO
+Prueba 20.00,ejemplo_ficticio,,20.0,C09,1200.0,1200,0.0,IGUAL
+Prueba 20.00,ejemplo_ficticio,,20.0,C10,1600.0,1500,100.0,EXCEDE
+Prueba 20.00,ejemplo_ficticio,,20.0,TOTAL,34000.0,33700.0,300.0,3 excedidas; COMPLETO (10 de 10 partidas)
+Prueba 21.00,ejemplo_ficticio,,21.0,C01,12600.0,12000,600.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C02,7560.0,7000,560.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C03,1575.0,1500,75.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C04,1050.0,1000,50.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C05,1575.0,1500,75.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C06,3780.0,3500,280.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C07,2940.0,2800,140.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C08,1680.0,1700,-20.0,DENTRO
+Prueba 21.00,ejemplo_ficticio,,21.0,C09,1260.0,1200,60.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,C10,1680.0,1500,180.0,EXCEDE
+Prueba 21.00,ejemplo_ficticio,,21.0,TOTAL,35700.0,33700.0,2000.0,9 excedidas; COMPLETO (10 de 10 partidas)
